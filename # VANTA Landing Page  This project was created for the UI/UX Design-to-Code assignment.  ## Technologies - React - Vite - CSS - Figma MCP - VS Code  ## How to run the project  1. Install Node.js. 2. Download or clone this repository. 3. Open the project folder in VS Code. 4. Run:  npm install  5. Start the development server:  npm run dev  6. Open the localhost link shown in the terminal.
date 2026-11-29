@@ -1,0 +1,25 @@
+# VANTA Landing Page
+
+This project was created for the UI/UX Design-to-Code assignment.
+
+## Technologies
+- React
+- Vite
+- CSS
+- Figma MCP
+- VS Code
+
+## How to run the project
+
+1. Install Node.js.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Run:
+
+npm install
+
+5. Start the development server:
+
+npm run dev
+
+6. Open the localhost link shown in the terminal.
